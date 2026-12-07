@@ -1,0 +1,8 @@
+packages:
+  - packages/*
+allowBuilds:
+  esbuild: true
+minimumReleaseAgeExclude:
+  - neco-quotient-encoding@0.1.1
+  - necoherence-http-adapter@0.4.1
+  - necoherence@0.4.1

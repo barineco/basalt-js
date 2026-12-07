@@ -1,0 +1,4 @@
+node_modules/
+/dist/
+packages/*/dist/
+tests/tarball-consumer/.work/

@@ -1,0 +1,36 @@
+{
+  "name": "@basaltjs/reactive",
+  "version": "0.1.0",
+  "description": "Dependency-graph reactivity with owned data and permission-checked ordering",
+  "license": "MIT",
+  "homepage": "https://github.com/barineco/basalt-js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/barineco/basalt-js.git",
+    "directory": "packages/reactive"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist/",
+    "README.md",
+    "README-ja.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "dependencies": {
+    "necoherence": "0.4.1"
+  }
+}

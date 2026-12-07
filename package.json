@@ -1,0 +1,29 @@
+{
+  "name": "basaltjs",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@basaltjs/compiler": "workspace:*",
+    "@basaltjs/dom": "workspace:*",
+    "@basaltjs/reactive": "workspace:*",
+    "necoherence": "0.4.1",
+    "necoherence-http-adapter": "0.4.1"
+  },
+  "devDependencies": {
+    "@types/jsdom": "21.1.7",
+    "esbuild": "0.23.1",
+    "jsdom": "26.1.0",
+    "tsx": "4.19.2",
+    "typescript": "5.7.3"
+  },
+  "scripts": {
+    "typecheck": "pnpm build:packages && tsc -p tsconfig.json",
+    "test": "pnpm build:packages && tsx tests/reactive-request.ts && tsx tests/reactive-evaluation.ts && tsx tests/dom-browser.ts && tsx tests/reactive-permission.ts && tsx tests/synthesis-acceptance.ts && tsx tests/synthesis-consumer.ts && tsx tests/network-effect-consumer.ts && node scripts/build-demo-site.mjs && tsx tests/demo-site.ts",
+    "build:demo": "pnpm build:packages && node scripts/build-demo-site.mjs",
+    "serve:demo": "node scripts/serve-demo-site.mjs",
+    "build:packages": "pnpm -r --sort build"
+  },
+  "workspaces": [
+    "packages/*"
+  ]
+}

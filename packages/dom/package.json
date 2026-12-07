@@ -1,0 +1,38 @@
+{
+  "name": "@basaltjs/dom",
+  "version": "0.1.0",
+  "description": "One-way DOM projection and browser adapters for BasaltJS",
+  "license": "MIT",
+  "homepage": "https://github.com/barineco/basalt-js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/barineco/basalt-js.git",
+    "directory": "packages/dom"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist/",
+    "README.md",
+    "README-ja.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "dependencies": {
+    "@basaltjs/reactive": "workspace:*",
+    "necoherence": "0.4.1",
+    "necoherence-http-adapter": "0.4.1"
+  }
+}

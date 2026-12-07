@@ -1,0 +1,38 @@
+{
+  "name": "@basaltjs/compiler",
+  "version": "0.1.0",
+  "description": "JSX compilation to @basaltjs/dom template calls",
+  "license": "MIT",
+  "homepage": "https://github.com/barineco/basalt-js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/barineco/basalt-js.git",
+    "directory": "packages/compiler"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist/",
+    "README.md",
+    "README-ja.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "dependencies": {
+    "@babel/core": "7.29.7",
+    "@babel/preset-typescript": "7.29.7",
+    "babel-plugin-jsx-dom-expressions": "0.40.7"
+  }
+}
