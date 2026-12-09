@@ -1,4 +1,4 @@
-# @basaltjs/reactive
+# @barineco/basalt-reactive
 
 [English](./README.md)
 
@@ -18,7 +18,7 @@
 親を破棄すると子ルートも同時に破棄されます。
 
 ```ts
-import { createRoot, createSignal, createMemo, createEffect } from "@basaltjs/reactive";
+import { createRoot, createSignal, createMemo, createEffect } from "@barineco/basalt-reactive";
 
 createRoot(() => {
   const [count, setCount] = createSignal(0);

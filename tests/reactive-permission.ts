@@ -12,7 +12,7 @@ import {
   type PermissionGraph,
   type ResidualItem,
   type StoreSnapshot,
-} from "@basaltjs/reactive";
+} from "@barineco/basalt-reactive";
 
 let failures = 0;
 const check = (name: string, condition: boolean, detail: unknown): void => {

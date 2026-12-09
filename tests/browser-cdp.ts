@@ -1,10 +1,10 @@
 import assert from "node:assert/strict";
-import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
-import { join } from "node:path";
+import { isAbsolute, join } from "node:path";
 import { spawn, spawnSync, type ChildProcess } from "node:child_process";
 import { build } from "esbuild";
-import { compile } from "@basaltjs/compiler";
+import { compile } from "@barineco/basalt-compiler";
 
 const DEADLINE_MS = 45_000;
 
@@ -12,12 +12,18 @@ const BROWSER_CANDIDATES = [
   "brave-browser",
   "chromium",
   "google-chrome",
+  "/Applications/Brave Browser.app/Contents/MacOS/Brave Browser",
+  "/Applications/Chromium.app/Contents/MacOS/Chromium",
+  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
 ];
+
+const isAvailable = (candidate: string): boolean =>
+  isAbsolute(candidate) ? existsSync(candidate) : spawnSync("which", [candidate]).status === 0;
 
 function resolveBrowser(): string {
   if (process.env.BASALT_BROWSER) return process.env.BASALT_BROWSER;
   for (const candidate of BROWSER_CANDIDATES) {
-    if (spawnSync("which", [candidate]).status === 0) return candidate;
+    if (isAvailable(candidate)) return candidate;
   }
   throw new Error(`no browser found; set BASALT_BROWSER (tried: ${BROWSER_CANDIDATES.join(", ")})`);
 }
@@ -31,8 +37,8 @@ export const View = (p) => (
 );`;
 
 const mount = `
-import { mountDomProjection } from "@basaltjs/dom";
-import { createRoot, createSignal } from "@basaltjs/reactive";
+import { mountDomProjection } from "@barineco/basalt-dom";
+import { createRoot, createSignal } from "@barineco/basalt-reactive";
 const [count, setCount] = createSignal(0);
 const [theme, setTheme] = createSignal("day");
 createRoot(() => {

@@ -1,5 +1,5 @@
-import { delegateEvents } from "@basaltjs/dom";
-import { batch, createSignal } from "@basaltjs/reactive";
+import { delegateEvents } from "@barineco/basalt-dom";
+import { batch, createSignal } from "@barineco/basalt-reactive";
 import { pickText, type LocalizedText } from "../i18n.ts";
 import { attachDemoView, readLocale, type DemoDefinition } from "../shared.ts";
 

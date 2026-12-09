@@ -13,12 +13,12 @@
 ## クイックスタート
 
 ```sh
-npm install @basaltjs/reactive @basaltjs/dom @basaltjs/compiler
+npm install @barineco/basalt-reactive @barineco/basalt-dom @barineco/basalt-compiler
 ```
 
 ```tsx
-import { createRoot, createSignal } from "@basaltjs/reactive";
-import { insert, mountDomProjection } from "@basaltjs/dom";
+import { createRoot, createSignal } from "@barineco/basalt-reactive";
+import { insert, mountDomProjection } from "@barineco/basalt-dom";
 
 const Counter = () => {
   const [count, setCount] = createSignal(0);
@@ -32,7 +32,7 @@ createRoot(() => {
 });
 ```
 
-JSX / TSX のソースは、`@basaltjs/compiler` が提供する
+JSX / TSX のソースは、`@barineco/basalt-compiler` が提供する
 関数 `compile(source, { filename })` で変換します。
 組み込み例 ( esbuild プラグイン ) は [scripts/build-demo-site.mjs](./scripts/build-demo-site.mjs) にあります。
 
@@ -40,9 +40,9 @@ JSX / TSX のソースは、`@basaltjs/compiler` が提供する
 
 | パッケージ | 役割 | 文書 |
 |---|---|---|
-| `@basaltjs/reactive` | シグナル・メモ・エフェクト、オーナー管理、コンテキスト、バッチ更新、権限付き順序検査 | [日本語](./packages/reactive/README-ja.md) / [English](./packages/reactive/README.md) |
-| `@basaltjs/dom` | 一方向の DOM 射影、イベント委譲、型付きのイベント拒否、リクエストアダプタ | [日本語](./packages/dom/README-ja.md) / [English](./packages/dom/README.md) |
-| `@basaltjs/compiler` | Babel で JSX / TSX を `@basaltjs/dom` のテンプレート呼び出しへ変換するコンパイラ | [日本語](./packages/compiler/README-ja.md) / [English](./packages/compiler/README.md) |
+| `@barineco/basalt-reactive` | シグナル・メモ・エフェクト、オーナー管理、コンテキスト、バッチ更新、権限付き順序検査 | [日本語](./packages/reactive/README-ja.md) / [English](./packages/reactive/README.md) |
+| `@barineco/basalt-dom` | 一方向の DOM 射影、イベント委譲、型付きのイベント拒否、リクエストアダプタ | [日本語](./packages/dom/README-ja.md) / [English](./packages/dom/README.md) |
+| `@barineco/basalt-compiler` | Babel で JSX / TSX を `@barineco/basalt-dom` のテンプレート呼び出しへ変換するコンパイラ | [日本語](./packages/compiler/README-ja.md) / [English](./packages/compiler/README.md) |
 
 ## 開発
 

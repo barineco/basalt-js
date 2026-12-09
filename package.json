@@ -1,11 +1,11 @@
 {
-  "name": "basaltjs",
+  "name": "basalt-js",
   "private": true,
   "type": "module",
   "dependencies": {
-    "@basaltjs/compiler": "workspace:*",
-    "@basaltjs/dom": "workspace:*",
-    "@basaltjs/reactive": "workspace:*",
+    "@barineco/basalt-compiler": "workspace:*",
+    "@barineco/basalt-dom": "workspace:*",
+    "@barineco/basalt-reactive": "workspace:*",
     "necoherence": "0.4.1",
     "necoherence-http-adapter": "0.4.1"
   },

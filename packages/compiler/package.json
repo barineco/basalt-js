@@ -1,7 +1,7 @@
 {
-  "name": "@basaltjs/compiler",
-  "version": "0.1.0",
-  "description": "JSX compilation to @basaltjs/dom template calls",
+  "name": "@barineco/basalt-compiler",
+  "version": "0.1.1",
+  "description": "JSX compilation to @barineco/basalt-dom template calls",
   "license": "MIT",
   "homepage": "https://github.com/barineco/basalt-js",
   "repository": {

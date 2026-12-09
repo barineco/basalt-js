@@ -20,8 +20,8 @@ import {
   type ReadSetAdoptionRejected,
   type ReadSetResourcePair,
   type RequestIdentity,
-} from "@basaltjs/reactive";
-import * as domExports from "@basaltjs/dom";
+} from "@barineco/basalt-reactive";
+import * as domExports from "@barineco/basalt-dom";
 import {
   addEventListener,
   classList,
@@ -57,8 +57,8 @@ import {
   type DomCommand,
   type DomProjection,
   type DomResourceId,
-} from "@basaltjs/dom";
-import { BasaltCompileError, compile } from "@basaltjs/compiler";
+} from "@barineco/basalt-dom";
+import { BasaltCompileError, compile } from "@barineco/basalt-compiler";
 import { observe, snapshotStore, type CostSelection, type MeaningPermission, type RequestInput, type ResourceBudget, type Store } from "necoherence";
 
 const dom = new JSDOM("");
@@ -1963,7 +1963,7 @@ export const View = (p) => (
   drainLifecycleDiagnostics();
   const extractDomImports = (compiledCode: string): Array<{ readonly exported: string; readonly local: string }> => {
     const imports: Array<{ readonly exported: string; readonly local: string }> = [];
-    for (const block of compiledCode.matchAll(/import\s*\{([^}]+)\}\s*from\s*["']@basaltjs\/dom["'];?/g)) {
+    for (const block of compiledCode.matchAll(/import\s*\{([^}]+)\}\s*from\s*["']@barineco\/basalt-dom["'];?/g)) {
       for (const raw of block[1].split(",")) {
         const trimmed = raw.trim();
         if (!trimmed) continue;
@@ -2023,7 +2023,7 @@ export const All = (p: Props) => (
   const exportMap = domExports as Readonly<Record<string, unknown>>;
   const importedNames = new Set<string>();
   for (const spec of importedSpecs) {
-    assert.equal(Object.prototype.hasOwnProperty.call(exportMap, spec.exported), true, `missing @basaltjs/dom export: ${spec.exported}`);
+    assert.equal(Object.prototype.hasOwnProperty.call(exportMap, spec.exported), true, `missing @barineco/basalt-dom export: ${spec.exported}`);
     assert.equal(typeof exportMap[spec.exported], "function", `expected function export: ${spec.exported}`);
     importedNames.add(spec.exported);
   }
@@ -2157,7 +2157,7 @@ export const DynamicView = (p: DynamicProps) => (
   assert.equal(projection.handlers.size, 0);
   assert.deepEqual(drainEvaluationDiagnostics(), []);
   assert.deepEqual(drainLifecycleDiagnostics(), []);
-  ok("compiler exhaustive JSX imports match @basaltjs/dom exports and dynamic style/bool attributes execute E2E");
+  ok("compiler exhaustive JSX imports match @barineco/basalt-dom exports and dynamic style/bool attributes execute E2E");
 }
 
 {

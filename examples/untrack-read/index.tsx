@@ -1,4 +1,4 @@
-import { batch, createEffect, createSignal, untrack } from "@basaltjs/reactive";
+import { batch, createEffect, createSignal, untrack } from "@barineco/basalt-reactive";
 import { pickText, type LocalizedText } from "../i18n.ts";
 import { attachDemoView, readLocale, type DemoDefinition } from "../shared.ts";
 

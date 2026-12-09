@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
-import { compile } from "@basaltjs/compiler";
+import { compile } from "@barineco/basalt-compiler";
 import { build } from "esbuild";
 import { JSDOM } from "jsdom";
 

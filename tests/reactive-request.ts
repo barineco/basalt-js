@@ -18,8 +18,8 @@ import {
   type ReadSetAcquisition,
   type RequestIdentity,
   type TerminalRequestResult,
-} from "@basaltjs/reactive";
-import { createBrowserRequestAdapter } from "@basaltjs/dom";
+} from "@barineco/basalt-reactive";
+import { createBrowserRequestAdapter } from "@barineco/basalt-dom";
 import { observe, snapshotStore, type AdapterFailure, type AdapterResult, type AdapterSignal, type CostSelection, type MeaningPermission, type RequestInput, type ResourceBudget, type Store } from "necoherence";
 
 const resource = Object.freeze({ kind: "test", name: "value" });

@@ -24,7 +24,7 @@ import {
   type RequestIdentity,
   type StoreSignal,
   type StoreSnapshot,
-} from "@basaltjs/reactive";
+} from "@barineco/basalt-reactive";
 import {
   addEventListener,
   createDomResourceId,
@@ -32,7 +32,7 @@ import {
   mountDomProjection,
   setAttribute,
   type DomProjection,
-} from "@basaltjs/dom";
+} from "@barineco/basalt-dom";
 import {
   applyStore,
   coherent,

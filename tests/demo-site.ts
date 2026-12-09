@@ -5,12 +5,12 @@ import { request as httpRequest } from "node:http";
 import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { compile } from "@basaltjs/compiler";
-import type { DomProjection } from "@basaltjs/dom";
+import { compile } from "@barineco/basalt-compiler";
+import type { DomProjection } from "@barineco/basalt-dom";
 import {
   drainEvaluationDiagnostics,
   drainLifecycleDiagnostics,
-} from "@basaltjs/reactive";
+} from "@barineco/basalt-reactive";
 import { build, type Plugin } from "esbuild";
 import { JSDOM } from "jsdom";
 import {
@@ -137,8 +137,8 @@ const verifyBuildArtifactsAndHygiene = async (): Promise<void> => {
 };
 
 const EXTERNAL_PACKAGES = new Set([
-  "@basaltjs/reactive",
-  "@basaltjs/dom",
+  "@barineco/basalt-reactive",
+  "@barineco/basalt-dom",
   "necoherence",
   "necoherence-http-adapter",
 ]);

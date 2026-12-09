@@ -15,7 +15,7 @@ import {
   provideContext,
   untrack,
   useContext,
-} from "@basaltjs/reactive";
+} from "@barineco/basalt-reactive";
 
 const tags = (failures: readonly EvaluationFailure[] | readonly LifecycleFailure[]): string => failures.map(f => f.tag).join(",");
 let evalCases = 0;

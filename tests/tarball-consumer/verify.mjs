@@ -4,13 +4,13 @@ import { lstatSync, mkdirSync, realpathSync, writeFileSync } from "node:fs";
 import { dirname, join, sep } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { JSDOM } from "jsdom";
-import { compile } from "@basaltjs/compiler";
-import { createRoot, createSignal, createEffect } from "@basaltjs/reactive";
+import { compile } from "@barineco/basalt-compiler";
+import { createRoot, createSignal, createEffect } from "@barineco/basalt-reactive";
 
 const here = dirname(fileURLToPath(import.meta.url));
 
 const nodeModules = realpathSync(join(here, "node_modules"));
-for (const name of ["necoherence", "necoherence-http-adapter", "neco-quotient-encoding", "@basaltjs/reactive", "@basaltjs/dom", "@basaltjs/compiler"]) {
+for (const name of ["necoherence", "necoherence-http-adapter", "neco-quotient-encoding", "@barineco/basalt-reactive", "@barineco/basalt-dom", "@barineco/basalt-compiler"]) {
   const entry = join(here, "node_modules", ...name.split("/"));
   assert.ok(!lstatSync(entry).isSymbolicLink(), `${name} must not be a symlink`);
   const real = realpathSync(entry);
@@ -18,8 +18,8 @@ for (const name of ["necoherence", "necoherence-http-adapter", "neco-quotient-en
   assert.ok(!real.includes(`${sep}packages${sep}`), `${name} must not resolve to workspace sources: ${real}`);
 }
 
-const source = `import { createRoot, createSignal } from "@basaltjs/reactive";
-import { mountDomProjection } from "@basaltjs/dom";
+const source = `import { createRoot, createSignal } from "@barineco/basalt-reactive";
+import { mountDomProjection } from "@barineco/basalt-dom";
 const Counter = () => {
   const [count, setCount] = createSignal(0);
   return (<div id="app"><span id="count">{count()}</span><button id="inc" onClick={() => setCount(count() + 1)}>+1</button></div>);
@@ -27,7 +27,7 @@ const Counter = () => {
 createRoot(() => { mountDomProjection({ document }); document.body.appendChild(<Counter />); });
 `;
 const compiled = compile(source, { filename: "consumer-fixture.tsx" }).code;
-assert.ok(compiled.includes("@basaltjs/dom"), "compiled output must reference @basaltjs/dom");
+assert.ok(compiled.includes("@barineco/basalt-dom"), "compiled output must reference @barineco/basalt-dom");
 assert.ok(compiled.includes("template"), "compiled output must use DOM templates");
 
 {
@@ -60,9 +60,9 @@ const tsc = spawnSync(join(here, "node_modules", ".bin", "tsc"), ["-p", join(her
 assert.equal(tsc.status, 0, `consumer typecheck failed:\n${tsc.stdout}${tsc.stderr}`);
 
 for (const specifier of [
-  "@basaltjs/reactive/dist/index.js",
-  "@basaltjs/dom/dist/index.js",
-  "@basaltjs/compiler/dist/index.js",
+  "@barineco/basalt-reactive/dist/index.js",
+  "@barineco/basalt-dom/dist/index.js",
+  "@barineco/basalt-compiler/dist/index.js",
   "necoherence/dist/index.js",
   "necoherence-http-adapter/dist/index.js",
   "neco-quotient-encoding/dist/index.js",

@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { createServer, type ServerResponse } from "node:http";
 import type { AddressInfo } from "node:net";
-import { createBrowserRequestAdapter, type BrowserHttpAdapter } from "@basaltjs/dom";
+import { createBrowserRequestAdapter, type BrowserHttpAdapter } from "@barineco/basalt-dom";
 import { networkEffect, type AdapterResult, type AdapterSignal, type AdapterFailure } from "necoherence";
 import { FetchHttpAdapter } from "necoherence-http-adapter";
 

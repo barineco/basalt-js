@@ -10,12 +10,12 @@ Live demo: [English](https://barineco.github.io/basalt-js/) / [日本語](https:
 ## Quickstart
 
 ```sh
-npm install @basaltjs/reactive @basaltjs/dom @basaltjs/compiler
+npm install @barineco/basalt-reactive @barineco/basalt-dom @barineco/basalt-compiler
 ```
 
 ```tsx
-import { createRoot, createSignal } from "@basaltjs/reactive";
-import { insert, mountDomProjection } from "@basaltjs/dom";
+import { createRoot, createSignal } from "@barineco/basalt-reactive";
+import { insert, mountDomProjection } from "@barineco/basalt-dom";
 
 const Counter = () => {
   const [count, setCount] = createSignal(0);
@@ -29,16 +29,16 @@ createRoot(() => {
 });
 ```
 
-Compile JSX / TSX sources with `compile(source, { filename })` from `@basaltjs/compiler`.
+Compile JSX / TSX sources with `compile(source, { filename })` from `@barineco/basalt-compiler`.
 See [scripts/build-demo-site.mjs](./scripts/build-demo-site.mjs) for an esbuild plugin example.
 
 ## Packages
 
 | Package | Role | Docs |
 |---|---|---|
-| `@basaltjs/reactive` | Signals, memos, effects, owner lifetimes, context, batching, and permission-checked ordering | [README](./packages/reactive/README.md) / [README-ja](./packages/reactive/README-ja.md) |
-| `@basaltjs/dom` | One-way DOM projection, delegated document events, typed event rejection, and request adapters | [README](./packages/dom/README.md) / [README-ja](./packages/dom/README-ja.md) |
-| `@basaltjs/compiler` | Babel-based JSX / TSX compiler emitting `@basaltjs/dom` template calls | [README](./packages/compiler/README.md) / [README-ja](./packages/compiler/README-ja.md) |
+| `@barineco/basalt-reactive` | Signals, memos, effects, owner lifetimes, context, batching, and permission-checked ordering | [README](./packages/reactive/README.md) / [README-ja](./packages/reactive/README-ja.md) |
+| `@barineco/basalt-dom` | One-way DOM projection, delegated document events, typed event rejection, and request adapters | [README](./packages/dom/README.md) / [README-ja](./packages/dom/README-ja.md) |
+| `@barineco/basalt-compiler` | Babel-based JSX / TSX compiler emitting `@barineco/basalt-dom` template calls | [README](./packages/compiler/README.md) / [README-ja](./packages/compiler/README-ja.md) |
 
 ## Development
 

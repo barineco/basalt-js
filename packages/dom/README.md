@@ -1,13 +1,13 @@
-# @basaltjs/dom
+# @barineco/basalt-dom
 
 [日本語](./README-ja.md)
 
 One-way DOM projection and browser adapters for BasaltJS.
 
-State changes in `@basaltjs/reactive` become DOM commands, and this
+State changes in `@barineco/basalt-reactive` become DOM commands, and this
 package projects them onto a browser document in a single direction.
 Its template helpers implement the runtime surface that
-`@basaltjs/compiler` emits for JSX. Browser adapters turn DOM events
+`@barineco/basalt-compiler` emits for JSX. Browser adapters turn DOM events
 into basis-bearing observations and drive typed request outcomes, so
 interaction enters the state layer through one path.
 
@@ -17,8 +17,8 @@ those helpers are released when listeners are removed or their owner scope
 is disposed.
 
 ```ts
-import { insert, mountDomProjection } from "@basaltjs/dom";
-import { createRoot } from "@basaltjs/reactive";
+import { insert, mountDomProjection } from "@barineco/basalt-dom";
+import { createRoot } from "@barineco/basalt-reactive";
 
 createRoot(() => {
   mountDomProjection({ document });

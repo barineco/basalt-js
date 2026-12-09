@@ -1,5 +1,5 @@
-import { disposeBrowserEventRoot, isBrowserEventDomainRejected, listenBrowserEvent, rejectBrowserEvent, type BrowserEventDomainRejected } from "@basaltjs/dom";
-import { batch, createSignal, createStoreSignal, getOwner, onCleanup, type ResourceId, type Store } from "@basaltjs/reactive";
+import { disposeBrowserEventRoot, isBrowserEventDomainRejected, listenBrowserEvent, rejectBrowserEvent, type BrowserEventDomainRejected } from "@barineco/basalt-dom";
+import { batch, createSignal, createStoreSignal, getOwner, onCleanup, type ResourceId, type Store } from "@barineco/basalt-reactive";
 import { observe, snapshotStore } from "necoherence";
 import { pickText, type LocalizedText } from "../i18n.ts";
 import { attachDemoView, readLocale, type DemoDefinition } from "../shared.ts";

@@ -23,7 +23,7 @@ export function compile(source: string, options: CompilerOptions = {}): Compiler
       babelrc: false,
       configFile: false,
       presets: [[presetTypescript, { onlyRemoveTypeImports: true }]],
-      plugins: [[jsxDomExpressions, { moduleName: "@basaltjs/dom", generate: "dom" }]],
+      plugins: [[jsxDomExpressions, { moduleName: "@barineco/basalt-dom", generate: "dom" }]],
     });
   } catch (cause) {
     throw new BasaltCompileError(`Failed to compile ${filename}`, filename, { cause });

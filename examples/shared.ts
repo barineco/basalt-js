@@ -1,4 +1,4 @@
-import { insert } from "@basaltjs/dom";
+import { insert } from "@barineco/basalt-dom";
 import { DEFAULT_LOCALE, type Locale, type LocalizedText } from "./i18n.ts";
 
 export type DemoGroup = "Reactivity" | "Ownership" | "DOM & Adapters";

@@ -1,5 +1,5 @@
-import { createRoot, createSignal } from "@basaltjs/reactive";
-import { mountDomProjection } from "@basaltjs/dom";
+import { createRoot, createSignal } from "@barineco/basalt-reactive";
+import { mountDomProjection } from "@barineco/basalt-dom";
 
 const Counter = () => {
   const [count, setCount] = createSignal(0);

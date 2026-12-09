@@ -1,6 +1,6 @@
 {
-  "name": "@basaltjs/dom",
-  "version": "0.1.0",
+  "name": "@barineco/basalt-dom",
+  "version": "0.1.1",
   "description": "One-way DOM projection and browser adapters for BasaltJS",
   "license": "MIT",
   "homepage": "https://github.com/barineco/basalt-js",
@@ -31,7 +31,7 @@
     "build": "tsc -p tsconfig.build.json"
   },
   "dependencies": {
-    "@basaltjs/reactive": "workspace:*",
+    "@barineco/basalt-reactive": "workspace:*",
     "necoherence": "0.4.1",
     "necoherence-http-adapter": "0.4.1"
   }

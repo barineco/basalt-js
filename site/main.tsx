@@ -1,10 +1,10 @@
-import { mountDomProjection, type DomProjection } from "@basaltjs/dom";
+import { mountDomProjection, type DomProjection } from "@barineco/basalt-dom";
 import {
   createEffect,
   createRoot,
   createSignal,
   onCleanup,
-} from "@basaltjs/reactive";
+} from "@barineco/basalt-reactive";
 import { asyncFailureDemo } from "../examples/async-failure/index.tsx";
 import { batchProjectionDemo } from "../examples/batch-projection/index.tsx";
 import { contextRecoveryDemo } from "../examples/context-recovery/index.tsx";
@@ -30,7 +30,7 @@ import { typedEventRejectionDemo } from "../examples/typed-event-rejection/index
 import { untrackReadDemo } from "../examples/untrack-read/index.tsx";
 
 const REPO_URL = "https://github.com/barineco/basalt-js";
-const VERSION = "0.1.0";
+const VERSION = "0.1.1";
 
 interface SiteText {
   readonly title: LocalizedText;
@@ -100,24 +100,24 @@ interface PackageOverview {
 
 const PACKAGES: readonly PackageOverview[] = [
   {
-    name: "@basaltjs/reactive",
+    name: "@barineco/basalt-reactive",
     summary: {
       en: "Fine-grained signals, memos, effects, owner trees, contexts, and atomic batching.",
       ja: "Signal・Memo・Effect、Owner による寿命管理、Context、バッチ更新を提供するコアパッケージ。",
     },
   },
   {
-    name: "@basaltjs/dom",
+    name: "@barineco/basalt-dom",
     summary: {
       en: "One-way DOM projection, delegated document events, typed event rejection, and request adapters.",
       ja: "一方向の DOM 更新、イベント委譲、型付き拒否、非同期アダプタを提供するパッケージ。",
     },
   },
   {
-    name: "@basaltjs/compiler",
+    name: "@barineco/basalt-compiler",
     summary: {
-      en: "JSX and TSX compiler emitting direct @basaltjs/dom runtime calls.",
-      ja: "JSX / TSX を @basaltjs/dom のランタイム呼び出しへ直接変換するコンパイラ。",
+      en: "JSX and TSX compiler emitting direct @barineco/basalt-dom runtime calls.",
+      ja: "JSX / TSX を @barineco/basalt-dom のランタイム呼び出しへ直接変換するコンパイラ。",
     },
   },
 ];

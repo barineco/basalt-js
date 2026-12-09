@@ -45,7 +45,7 @@ import {
   type ReadSetMalformed,
   type ReadSetResourcePair,
   type StoreSignal,
-} from "@basaltjs/reactive";
+} from "@barineco/basalt-reactive";
 
 type DelegatedEventElement = Element & { [name: string]: unknown };
 

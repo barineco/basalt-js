@@ -1,6 +1,6 @@
 {
-  "name": "@basaltjs/reactive",
-  "version": "0.1.0",
+  "name": "@barineco/basalt-reactive",
+  "version": "0.1.1",
   "description": "Dependency-graph reactivity with owned data and permission-checked ordering",
   "license": "MIT",
   "homepage": "https://github.com/barineco/basalt-js",

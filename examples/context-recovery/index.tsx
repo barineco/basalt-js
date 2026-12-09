@@ -1,4 +1,4 @@
-import { createContext, createEffect, createRoot, createSignal, getOwner, onCleanup, provideContext, useContext } from "@basaltjs/reactive";
+import { createContext, createEffect, createRoot, createSignal, getOwner, onCleanup, provideContext, useContext } from "@barineco/basalt-reactive";
 import { pickText, type LocalizedText } from "../i18n.ts";
 import { attachDemoView, readLocale, type DemoDefinition } from "../shared.ts";
 

@@ -1,4 +1,4 @@
-# @basaltjs/reactive
+# @barineco/basalt-reactive
 
 [日本語](./README-ja.md)
 
@@ -18,7 +18,7 @@ inside an active owner attaches the new root to that parent, so disposing
 the parent also disposes the child root.
 
 ```ts
-import { createRoot, createSignal, createMemo, createEffect } from "@basaltjs/reactive";
+import { createRoot, createSignal, createMemo, createEffect } from "@barineco/basalt-reactive";
 
 createRoot(() => {
   const [count, setCount] = createSignal(0);

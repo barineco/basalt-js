@@ -1,5 +1,5 @@
-import { addEventListener } from "@basaltjs/dom";
-import { batch, createEffect, createRoot, createSignal, getOwner, onCleanup } from "@basaltjs/reactive";
+import { addEventListener } from "@barineco/basalt-dom";
+import { batch, createEffect, createRoot, createSignal, getOwner, onCleanup } from "@barineco/basalt-reactive";
 import { pickText, type LocalizedText } from "../i18n.ts";
 import { attachDemoView, readLocale, type DemoDefinition } from "../shared.ts";
 

@@ -1,12 +1,12 @@
-# @basaltjs/dom
+# @barineco/basalt-dom
 
 [English](./README.md)
 
 BasaltJS 向けに、一方向の DOM 射影とブラウザアダプタを提供するパッケージです。
 
-状態層の `@basaltjs/reactive` での変化から DOM コマンドを生成し、
+状態層の `@barineco/basalt-reactive` での変化から DOM コマンドを生成し、
 このパッケージがブラウザの `document` へ一方向に射影します。
-テンプレート補助関数は、`@basaltjs/compiler` が JSX から出力する
+テンプレート補助関数は、`@barineco/basalt-compiler` が JSX から出力する
 呼び出しの実体を担います。
 ブラウザアダプタは DOM イベントを状態の版 ( basis ) 付きの観測へ変換し、
 非同期リクエストの型付き結果を状態層へ渡します。
@@ -17,8 +17,8 @@ BasaltJS 向けに、一方向の DOM 射影とブラウザアダプタを提供
 オーナースコープの破棄時に自動的に解放されます。
 
 ```ts
-import { insert, mountDomProjection } from "@basaltjs/dom";
-import { createRoot } from "@basaltjs/reactive";
+import { insert, mountDomProjection } from "@barineco/basalt-dom";
+import { createRoot } from "@barineco/basalt-reactive";
 
 createRoot(() => {
   mountDomProjection({ document });

@@ -8,13 +8,13 @@ importers:
 
   .:
     dependencies:
-      '@basaltjs/compiler':
+      '@barineco/basalt-compiler':
         specifier: workspace:*
         version: link:packages/compiler
-      '@basaltjs/dom':
+      '@barineco/basalt-dom':
         specifier: workspace:*
         version: link:packages/dom
-      '@basaltjs/reactive':
+      '@barineco/basalt-reactive':
         specifier: workspace:*
         version: link:packages/reactive
       necoherence:
@@ -54,7 +54,7 @@ importers:
 
   packages/dom:
     dependencies:
-      '@basaltjs/reactive':
+      '@barineco/basalt-reactive':
         specifier: workspace:*
         version: link:../reactive
       necoherence:

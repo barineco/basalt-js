@@ -1,4 +1,4 @@
-import { compile } from "@basaltjs/compiler";
+import { compile } from "@barineco/basalt-compiler";
 import { build } from "esbuild";
 import { cp, mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";

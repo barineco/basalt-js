@@ -1,22 +1,22 @@
 {
-  "name": "basaltjs-tarball-consumer",
+  "name": "basalt-js-tarball-consumer",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "dependencies": {
     "necoherence": "0.4.1",
     "necoherence-http-adapter": "0.4.1",
-    "@basaltjs/reactive": "file:../../vendor/basaltjs-reactive-0.1.0.tgz",
-    "@basaltjs/dom": "file:../../vendor/basaltjs-dom-0.1.0.tgz",
-    "@basaltjs/compiler": "file:../../vendor/basaltjs-compiler-0.1.0.tgz"
+    "@barineco/basalt-reactive": "file:../../vendor/barineco-basalt-reactive-0.1.1.tgz",
+    "@barineco/basalt-dom": "file:../../vendor/barineco-basalt-dom-0.1.1.tgz",
+    "@barineco/basalt-compiler": "file:../../vendor/barineco-basalt-compiler-0.1.1.tgz"
   },
   "devDependencies": {
     "jsdom": "27.4.0",
     "typescript": "5.7.3"
   },
   "overrides": {
-    "@basaltjs/reactive": "file:../../vendor/basaltjs-reactive-0.1.0.tgz",
-    "@basaltjs/dom": "file:../../vendor/basaltjs-dom-0.1.0.tgz",
-    "@basaltjs/compiler": "file:../../vendor/basaltjs-compiler-0.1.0.tgz"
+    "@barineco/basalt-reactive": "file:../../vendor/barineco-basalt-reactive-0.1.1.tgz",
+    "@barineco/basalt-dom": "file:../../vendor/barineco-basalt-dom-0.1.1.tgz",
+    "@barineco/basalt-compiler": "file:../../vendor/barineco-basalt-compiler-0.1.1.tgz"
   }
 }

@@ -1,4 +1,4 @@
-import { createBrowserRequestAdapter, type BrowserHttpFetchLike, type BrowserRequest } from "@basaltjs/dom";
+import { createBrowserRequestAdapter, type BrowserHttpFetchLike, type BrowserRequest } from "@barineco/basalt-dom";
 import {
   batch,
   createSignal,
@@ -7,7 +7,7 @@ import {
   type ExecutionHandle,
   type RequestFootprint,
   type RequestIdentity,
-} from "@basaltjs/reactive";
+} from "@barineco/basalt-reactive";
 import { FetchHttpAdapter } from "necoherence-http-adapter";
 import { pickText, type Locale, type LocalizedText } from "../i18n.ts";
 import { attachDemoView, readLocale, type DemoDefinition } from "../shared.ts";

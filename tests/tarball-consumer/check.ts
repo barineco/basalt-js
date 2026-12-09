@@ -1,4 +1,4 @@
-import { compile } from "@basaltjs/compiler";
+import { compile } from "@barineco/basalt-compiler";
 import {
   createBrowser,
   createBrowserRequestAdapter,
@@ -20,7 +20,7 @@ import {
   type BrowserRequestAdapterOptions,
   type DomCommand,
   type DomResult,
-} from "@basaltjs/dom";
+} from "@barineco/basalt-dom";
 import {
   batch,
   createContext,
@@ -38,7 +38,7 @@ import {
   type Context,
   type Owner,
   type StoreSignal,
-} from "@basaltjs/reactive";
+} from "@barineco/basalt-reactive";
 
 const result = compile("const v = () => <div/>;", { filename: "check.tsx" });
 const code: string = result.code;
