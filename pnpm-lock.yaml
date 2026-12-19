@@ -18,11 +18,11 @@ importers:
         specifier: workspace:*
         version: link:packages/reactive
       necoherence:
-        specifier: 0.4.1
-        version: 0.4.1
+        specifier: 0.5.0
+        version: 0.5.0
       necoherence-http-adapter:
-        specifier: 0.4.1
-        version: 0.4.1(necoherence@0.4.1)
+        specifier: 0.5.0
+        version: 0.5.0(necoherence@0.5.0)
     devDependencies:
       '@types/jsdom':
         specifier: 21.1.7
@@ -58,17 +58,17 @@ importers:
         specifier: workspace:*
         version: link:../reactive
       necoherence:
-        specifier: 0.4.1
-        version: 0.4.1
+        specifier: 0.5.0
+        version: 0.5.0
       necoherence-http-adapter:
-        specifier: 0.4.1
-        version: 0.4.1(necoherence@0.4.1)
+        specifier: 0.5.0
+        version: 0.5.0(necoherence@0.5.0)
 
   packages/reactive:
     dependencies:
       necoherence:
-        specifier: 0.4.1
-        version: 0.4.1
+        specifier: 0.5.0
+        version: 0.5.0
 
 packages:
 
@@ -557,13 +557,13 @@ packages:
     resolution: {integrity: sha512-K8BpuFI1d8Pmurmh57cvA5Zn47o7QBrGiwJnZBIAwownxRgfiIGwJfw/Yi5nuSk7bgpnIG7mEKRHdN8O6+9JSA==}
     engines: {node: '>=24.11.0'}
 
-  necoherence-http-adapter@0.4.1:
-    resolution: {integrity: sha512-Q03JBQfmvhH0+YWkcVg8/CJisYPNLzkf/UBQFKcJbcTCFjVymOrxUxDr7QA843aIADBFLMjHiRkpW3+DjmZf0A==}
+  necoherence-http-adapter@0.5.0:
+    resolution: {integrity: sha512-/EeNsb10QTJfeLf9pK3TDZyJqYfiVE0RqDGr0Xv0XsG5GL/ktMBPr+1g0DTxnQPdygPC9aUDXyLTvoJx1TZRkw==}
     peerDependencies:
-      necoherence: 0.4.1
+      necoherence: 0.5.0
 
-  necoherence@0.4.1:
-    resolution: {integrity: sha512-WweCCW7k1S3dIilors3UaNPCvZPbyT6BKu3Cx47cF+oswP9rT5Hx4tipNnvR+6z41817ptp5aP2w1PIyFDEo/Q==}
+  necoherence@0.5.0:
+    resolution: {integrity: sha512-HuFGV00mjUUG+UDK7p0iohoR5ZNg0d9KQtNRrNVeWGMf9rNsCUGYFa9yXoSK4M3ofGFonzTUX+eYHbCX8GDOAg==}
 
   node-releases@2.0.55:
     resolution: {integrity: sha512-mIrE/Cw9y+9Au6dS5vDKDhQza9YvG6w+ZrS6X+ZzA7yFW/soAeaups4Qzn1bL6g5FVy8WtP79+0j82oPIbqRjQ==}
@@ -1166,11 +1166,11 @@ snapshots:
 
   neco-quotient-retention@0.1.0: {}
 
-  necoherence-http-adapter@0.4.1(necoherence@0.4.1):
+  necoherence-http-adapter@0.5.0(necoherence@0.5.0):
     dependencies:
-      necoherence: 0.4.1
+      necoherence: 0.5.0
 
-  necoherence@0.4.1:
+  necoherence@0.5.0:
     dependencies:
       '@noble/hashes': 2.4.0
       jsonc-parser: 3.3.1

@@ -6,8 +6,8 @@
     "@barineco/basalt-compiler": "workspace:*",
     "@barineco/basalt-dom": "workspace:*",
     "@barineco/basalt-reactive": "workspace:*",
-    "necoherence": "0.4.1",
-    "necoherence-http-adapter": "0.4.1"
+    "necoherence": "0.5.0",
+    "necoherence-http-adapter": "0.5.0"
   },
   "devDependencies": {
     "@types/jsdom": "21.1.7",

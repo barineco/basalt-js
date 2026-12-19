@@ -30,7 +30,7 @@ import { typedEventRejectionDemo } from "../examples/typed-event-rejection/index
 import { untrackReadDemo } from "../examples/untrack-read/index.tsx";
 
 const REPO_URL = "https://github.com/barineco/basalt-js";
-const VERSION = "0.1.1";
+const VERSION = "0.2.0";
 
 interface SiteText {
   readonly title: LocalizedText;
